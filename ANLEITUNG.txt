@@ -1,0 +1,35 @@
+ONLYAI – ERKENNTNISLABOR 0.3 | GitHub Pages
+==========================================
+Erkennen, was noch nicht sichtbar ist. Ermöglichen, was noch nicht existiert.
+
+1. ONLINE STELLEN
+- ZIP vollständig entpacken. Die drei Dateien index.html, style.css und app.js liegen gemeinsam im selben Ordner.
+- GitHub.com öffnen, anmelden, oben + > New repository.
+- Repository-Name: onlyai-labor (oder eigener Name). Public wählen, Create repository.
+- Im leeren Repository „uploading an existing file“ anklicken; bei einem bestehenden Repository Add file > Upload files.
+- index.html, style.css, app.js, .nojekyll (optional), ANLEITUNG.txt aus dem entpackten Ordner hochladen, NICHT das ZIP und NICHT den ganzen übergeordneten Ordner.
+- Commit changes anklicken. Keine privaten Daten, Newsletter oder Sicherungen hochladen!
+- Settings > Pages > Build and deployment: Source = Deploy from a branch; Branch = main, Folder = / (root); Save.
+- Sobald GitHub die Veröffentlichung bestätigt, steht unter Pages die tatsächliche URL, üblicherweise https://DEINNAME.github.io/onlyai-labor/ .
+- Später: dieselben drei Programmdateien ersetzen und Commit changes. Browser mit Strg+F5 neu laden. Daten bleiben bei gleicher URL und Browserprofil erhalten (Sicherung zuvor empfohlen).
+Offizielle Hilfe: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+
+2. ERSTER VERSUCH OHNE API
+- Übersicht > Fiktiven Beispieldatensatz laden. Die sieben erfundenen Quellen werden ausgewählt.
+- Untersuchung > Operatoren prüfen, optional eigenes Umsetzungsprofil ausfüllen.
+- OnlyAI-Auftrag erzeugen. Für reine Funktionsprobe: Fiktives Beispiel-Ergebnis einsetzen > Ergebnis als Akte speichern. Dies ist ein vorgefertigtes Beispiel, keine KI-Analyse.
+- Für echten Test: OnlyAI-Auftrag erzeugen > Auftrag kopieren > ChatGPT öffnen > neuen Chat starten, Auftrag einfügen. Antwort als JSON kopieren (bei Bedarf um ausschließlich valides JSON bitten). In OnlyAI bei KI-Ergebnis einfügen > Ergebnis als Akte speichern. Die Quellenauswahl muss mit dem erzeugten Auftrag übereinstimmen. Bei Seitenneuladen Auftrag erneut erzeugen; ungespeicherte Eingaben bleiben nicht erhalten.
+- In der Akte: KI-Aussagen sind nicht verifiziert. Suchlinks öffnen, recherchieren und eigenes Prüfprotokoll mit Quellen, Begriffen, Sprachen, Grenzen und Datum speichern. Ohne Recherche Status „Nicht geprüft“ belassen. Danach Handlungsschritte prüfen/abhaken und Wirkung als neue Information erfassen.
+- Neu untersuchen erzeugt nach Übernahme eine neue Version. Ergebnis bearbeiten ermöglicht Korrektur des JSON; neue Version, Prüfstatus und Handlungsliste werden neu gesetzt. Alte Ergebnisversionen bleiben erhalten; Prüfprotokolle tragen Versionsnummer. Handlungshäkchen werden beim Versionswechsel zurückgesetzt.
+- Vergleichsauftrag: gleiche Quellen in einem neuen Chat mit demselben KI-Modell untersuchen. Vergleich separat speichern. Unterschiede in Quellentreue, Neuheit, konkreten Mechanismen, menschlichem/wirtschaftlichem Nutzen und Durchführbarkeit dokumentieren. Keine garantierte Überlegenheit.
+
+3. ECHTE NEWSLETTER
+- Bestehenden Thunderbird-Import 0.2 per START.bat ausführen (Thunderbird vorher schließen). Im Ausgabeordner liegt newsletter.json (Pfad im Importprogramm / Browser prüfen).
+- OnlyAI > Nach-Richten > Newsletter-Datei auswählen. JSON wählen. Dubletten werden anhand Message-ID oder exakter Inhaltskombination erkannt. Der Import ist manuell und übernimmt nur Text/Metadaten, keine HTML-Ansicht und keine Bilder. Bilder weiterhin im bisherigen Import ansehen; Beschreibungen manuell ergänzen.
+- Quellen klassifizieren und auswählen. Mehrfachauswahl mit Strg+Klick. Persönliche Informationen vor Weitergabe an eine KI prüfen. Nur die ausgewählten Quellen werden in den Prompt aufgenommen.
+
+4. DATENSCHUTZ UND GRENZEN
+- GitHub Pages hostet nur Programmdateien öffentlich. Keine Nutzerverwaltung, keine Server-Datenbank, keine automatische Gerätesynchronisierung, keine automatische KI oder Hintergrundrecherche. Externe KI erfordert bewusstes Kopieren/Einfügen. Kein API-Schlüssel erforderlich.
+- Daten im Browser-localStorage, nicht verschlüsselt, abhängig von Browserprofil/URL. Bei sensiblen Daten besser keine persönlichen Angaben speichern. Sicherungen können alle Quellen und Akten enthalten: nur privat speichern. Browserdaten können verloren gehen; regelmäßig Sicherung exportieren. Über „Sicherung laden“ auf einem anderen Gerät übernehmen (ersetzt den bisherigen Bestand).
+- Verifikation der Wahrheit und Neuheit ist ein menschlich bzw. extern recherchierter Vorgang; die Anwendung prüft JSON-Struktur, Quellen-IDs und Pflichtfelder, nicht die tatsächliche Gültigkeit. Ein fehlender Treffer ist kein Beweis der Weltneuheit. Bei ungeprüften Angaben keine konkreten Ansprüche, Fristen, Diagnosen oder Förderungen voraussetzen.
+- Die vorhandene lokale Ollama-Installation wird nicht verändert und ist nicht direkt angeschlossen. GitHub Pages kann kein Python oder KI-Modell als Server ausführen. Für spätere direkte KI-Nutzung ist eine separate abgesicherte Schnittstelle erforderlich; kein geheimer Schlüssel in öffentliches JavaScript.
