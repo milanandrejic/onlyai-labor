@@ -1,26 +1,9 @@
-ONLYAI – ERKENNTNISLABOR 0.4
-Erkennen, was noch nicht sichtbar ist. Ermöglichen, was noch nicht existiert.
+OnlyAI 0.4.1 – Navigationskorrektur
 
-UPDATE DER BESTEHENDEN GITHUB-PAGES-SEITE
-1. In OnlyAI 0.3 oben rechts „Sicherung exportieren“ anklicken. Datei sicher aufbewahren.
-2. ZIP entpacken. Das bestehende GitHub-Repository öffnen, kein neues Repository anlegen.
-3. Add file > Upload files. index.html, app.js, style.css und ANLEITUNG.txt hochladen, vorhandene Dateien ersetzen. Die bereits vorhandene .nojekyll-Datei kann bleiben.
-4. Commit changes. Nach erfolgreicher Bereitstellung dieselbe Pages-Adresse öffnen und Strg+F5 drücken. In der Kopfzeile muss 0.4 stehen.
-5. Browserdaten bleiben bei gleicher Adresse und gleichem Browser normalerweise erhalten. Falls nötig die vorherige Sicherung laden (ersetzt den aktuellen Bestand).
+1. Falls möglich, in der alten Version Sicherung exportieren. Keine Browserdaten löschen.
+2. GitHub: bestehendes OnlyAI-Repository öffnen. Add file > Upload files. Nur index.html aus diesem Paket hochladen und die bestehende index.html ersetzen. Commit changes. Alte app.js und style.css dürfen liegen bleiben; sie werden nicht mehr verwendet.
+3. Unter Settings > Pages nachsehen, ob die Veröffentlichung erfolgreich war. Dieselbe Pages-Adresse öffnen und Strg+F5 drücken. In der Kopfzeile steht 0.4.1 und Programm bereit.
+4. 02 Nach-Richten anklicken, danach 03 Untersuchung und 04 Erkenntnisakten.
+5. Vorhandene Browserdaten bleiben bei gleicher Adresse und gleichem Browser normalerweise erhalten.
 
-ERSTER TEST MIT BEREITS ERSTELLTEM ERGEBNIS
-Die separat bereitgestellte OnlyAI-Ergebnis-01.json NICHT auf GitHub hochladen.
-In 03 Untersuchung unten unter „Ergebnis übernehmen“ auf „Ergebnisdatei laden“ klicken und diese Datei wählen. Sie enthält die exakt zu deiner früheren Untersuchung gehörenden sieben Quellen-IDs. Voraussetzung: dieselben sieben Quellen befinden sich im Browserbestand (nicht erneut als Beispieldaten erzeugen). Falls der ursprüngliche Auftrag nicht mehr aktiv ist, kann 0.4 die Quellen über ihre IDs zuordnen.
-Bei abweichenden IDs einen neuen Auftrag mit den tatsächlich gespeicherten Quellen erzeugen.
-04 Erkenntnisakten: vier kompakte Antworten; Details können aufgeklappt werden. Den nächsten Handlungsschritt abhaken, um den folgenden anzuzeigen.
-
-NEUE UNTERSUCHUNG
-1. 02 Nach-Richten öffnen. Text einfügen, optional Titel, Art und Quelle angeben. Alternativ eine TXT-, Markdown-, CSV- oder JSON-Textdatei einlesen (bis 2 MB; lange Texte in sinnvolle Auszüge gliedern).
-2. „Speichern und untersuchen“ für eine Quelle oder mehrere Informationen zunächst zum Bestand hinzufügen und anschließend unter 03 auswählen.
-3. Der Einzelquellenauftrag wird automatisch erzeugt; bei einer manuellen Quellenauswahl „OnlyAI-Auftrag erzeugen“ anklicken. Alle Operatoren sind standardmäßig verfügbar; die KI soll begründet auswählen. Persönliches Profil und Untersuchungsverfahren sind optional.
-4. Auftrag ansehen und prüfen. „Auftrag kopieren“, „ChatGPT öffnen“, Auftrag einfügen. Die KI um eine herunterladbare OnlyAI-Ergebnis.json bitten, falls sie diese nicht selbst bereitstellt.
-5. Ergebnisdatei herunterladen, zurück in OnlyAI gehen, „Ergebnisdatei laden“. Alternativ den vollständigen JSON-Codeblock in das aufklappbare Antwortfeld einfügen und speichern.
-6. Die Erkenntnisakte zeigt Entdeckung, Neuheit, menschlichen und wirtschaftlichen Wert, nächsten Handlungsschritt. Vollständige Quellen, Nachweise, institutionelle Möglichkeiten, Prüfprotokolle, Impact und Versionshistorie stehen unter Vertiefung.
-
-GRENZEN / DATENSCHUTZ
-Keine automatische E-Mail-Sammlung, keine API, kein KI-Server. Die Anwendung erzeugt Untersuchungsaufträge und verwaltet Ergebnisse. Die eigentliche KI-Analyse und Recherche erfolgt außerhalb der statischen Seite. Die Dateiübernahme prüft die Struktur und Quellen-IDs, nicht die Wahrheit. PDF, DOCX, Buchdateien, Bilder, Audio und Videos werden nicht automatisch ausgewertet: geeigneten Text/Transkript/Beschreibung eingeben, Original bei Bedarf in der externen KI mitgeben. Persönliche Informationen und Erkenntnisdateien nicht in das öffentliche Repository laden. Sie verbleiben im Browser, bis sie ausdrücklich exportiert oder an eine externe KI weitergegeben werden. Regelmäßig eine Sicherung exportieren.
+Die Methodik und Funktionen der Version 0.4 bleiben erhalten. KI-Auftrag und Ergebnisübernahme erfolgen weiterhin extern, ohne API. Keine persönlichen Daten oder Ergebnisdateien in das öffentliche Repository hochladen.
