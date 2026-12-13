@@ -1,35 +1,26 @@
-ONLYAI – ERKENNTNISLABOR 0.3 | GitHub Pages
-==========================================
+ONLYAI – ERKENNTNISLABOR 0.4
 Erkennen, was noch nicht sichtbar ist. Ermöglichen, was noch nicht existiert.
 
-1. ONLINE STELLEN
-- ZIP vollständig entpacken. Die drei Dateien index.html, style.css und app.js liegen gemeinsam im selben Ordner.
-- GitHub.com öffnen, anmelden, oben + > New repository.
-- Repository-Name: onlyai-labor (oder eigener Name). Public wählen, Create repository.
-- Im leeren Repository „uploading an existing file“ anklicken; bei einem bestehenden Repository Add file > Upload files.
-- index.html, style.css, app.js, .nojekyll (optional), ANLEITUNG.txt aus dem entpackten Ordner hochladen, NICHT das ZIP und NICHT den ganzen übergeordneten Ordner.
-- Commit changes anklicken. Keine privaten Daten, Newsletter oder Sicherungen hochladen!
-- Settings > Pages > Build and deployment: Source = Deploy from a branch; Branch = main, Folder = / (root); Save.
-- Sobald GitHub die Veröffentlichung bestätigt, steht unter Pages die tatsächliche URL, üblicherweise https://DEINNAME.github.io/onlyai-labor/ .
-- Später: dieselben drei Programmdateien ersetzen und Commit changes. Browser mit Strg+F5 neu laden. Daten bleiben bei gleicher URL und Browserprofil erhalten (Sicherung zuvor empfohlen).
-Offizielle Hilfe: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+UPDATE DER BESTEHENDEN GITHUB-PAGES-SEITE
+1. In OnlyAI 0.3 oben rechts „Sicherung exportieren“ anklicken. Datei sicher aufbewahren.
+2. ZIP entpacken. Das bestehende GitHub-Repository öffnen, kein neues Repository anlegen.
+3. Add file > Upload files. index.html, app.js, style.css und ANLEITUNG.txt hochladen, vorhandene Dateien ersetzen. Die bereits vorhandene .nojekyll-Datei kann bleiben.
+4. Commit changes. Nach erfolgreicher Bereitstellung dieselbe Pages-Adresse öffnen und Strg+F5 drücken. In der Kopfzeile muss 0.4 stehen.
+5. Browserdaten bleiben bei gleicher Adresse und gleichem Browser normalerweise erhalten. Falls nötig die vorherige Sicherung laden (ersetzt den aktuellen Bestand).
 
-2. ERSTER VERSUCH OHNE API
-- Übersicht > Fiktiven Beispieldatensatz laden. Die sieben erfundenen Quellen werden ausgewählt.
-- Untersuchung > Operatoren prüfen, optional eigenes Umsetzungsprofil ausfüllen.
-- OnlyAI-Auftrag erzeugen. Für reine Funktionsprobe: Fiktives Beispiel-Ergebnis einsetzen > Ergebnis als Akte speichern. Dies ist ein vorgefertigtes Beispiel, keine KI-Analyse.
-- Für echten Test: OnlyAI-Auftrag erzeugen > Auftrag kopieren > ChatGPT öffnen > neuen Chat starten, Auftrag einfügen. Antwort als JSON kopieren (bei Bedarf um ausschließlich valides JSON bitten). In OnlyAI bei KI-Ergebnis einfügen > Ergebnis als Akte speichern. Die Quellenauswahl muss mit dem erzeugten Auftrag übereinstimmen. Bei Seitenneuladen Auftrag erneut erzeugen; ungespeicherte Eingaben bleiben nicht erhalten.
-- In der Akte: KI-Aussagen sind nicht verifiziert. Suchlinks öffnen, recherchieren und eigenes Prüfprotokoll mit Quellen, Begriffen, Sprachen, Grenzen und Datum speichern. Ohne Recherche Status „Nicht geprüft“ belassen. Danach Handlungsschritte prüfen/abhaken und Wirkung als neue Information erfassen.
-- Neu untersuchen erzeugt nach Übernahme eine neue Version. Ergebnis bearbeiten ermöglicht Korrektur des JSON; neue Version, Prüfstatus und Handlungsliste werden neu gesetzt. Alte Ergebnisversionen bleiben erhalten; Prüfprotokolle tragen Versionsnummer. Handlungshäkchen werden beim Versionswechsel zurückgesetzt.
-- Vergleichsauftrag: gleiche Quellen in einem neuen Chat mit demselben KI-Modell untersuchen. Vergleich separat speichern. Unterschiede in Quellentreue, Neuheit, konkreten Mechanismen, menschlichem/wirtschaftlichem Nutzen und Durchführbarkeit dokumentieren. Keine garantierte Überlegenheit.
+ERSTER TEST MIT BEREITS ERSTELLTEM ERGEBNIS
+Die separat bereitgestellte OnlyAI-Ergebnis-01.json NICHT auf GitHub hochladen.
+In 03 Untersuchung unten unter „Ergebnis übernehmen“ auf „Ergebnisdatei laden“ klicken und diese Datei wählen. Sie enthält die exakt zu deiner früheren Untersuchung gehörenden sieben Quellen-IDs. Voraussetzung: dieselben sieben Quellen befinden sich im Browserbestand (nicht erneut als Beispieldaten erzeugen). Falls der ursprüngliche Auftrag nicht mehr aktiv ist, kann 0.4 die Quellen über ihre IDs zuordnen.
+Bei abweichenden IDs einen neuen Auftrag mit den tatsächlich gespeicherten Quellen erzeugen.
+04 Erkenntnisakten: vier kompakte Antworten; Details können aufgeklappt werden. Den nächsten Handlungsschritt abhaken, um den folgenden anzuzeigen.
 
-3. ECHTE NEWSLETTER
-- Bestehenden Thunderbird-Import 0.2 per START.bat ausführen (Thunderbird vorher schließen). Im Ausgabeordner liegt newsletter.json (Pfad im Importprogramm / Browser prüfen).
-- OnlyAI > Nach-Richten > Newsletter-Datei auswählen. JSON wählen. Dubletten werden anhand Message-ID oder exakter Inhaltskombination erkannt. Der Import ist manuell und übernimmt nur Text/Metadaten, keine HTML-Ansicht und keine Bilder. Bilder weiterhin im bisherigen Import ansehen; Beschreibungen manuell ergänzen.
-- Quellen klassifizieren und auswählen. Mehrfachauswahl mit Strg+Klick. Persönliche Informationen vor Weitergabe an eine KI prüfen. Nur die ausgewählten Quellen werden in den Prompt aufgenommen.
+NEUE UNTERSUCHUNG
+1. 02 Nach-Richten öffnen. Text einfügen, optional Titel, Art und Quelle angeben. Alternativ eine TXT-, Markdown-, CSV- oder JSON-Textdatei einlesen (bis 2 MB; lange Texte in sinnvolle Auszüge gliedern).
+2. „Speichern und untersuchen“ für eine Quelle oder mehrere Informationen zunächst zum Bestand hinzufügen und anschließend unter 03 auswählen.
+3. Der Einzelquellenauftrag wird automatisch erzeugt; bei einer manuellen Quellenauswahl „OnlyAI-Auftrag erzeugen“ anklicken. Alle Operatoren sind standardmäßig verfügbar; die KI soll begründet auswählen. Persönliches Profil und Untersuchungsverfahren sind optional.
+4. Auftrag ansehen und prüfen. „Auftrag kopieren“, „ChatGPT öffnen“, Auftrag einfügen. Die KI um eine herunterladbare OnlyAI-Ergebnis.json bitten, falls sie diese nicht selbst bereitstellt.
+5. Ergebnisdatei herunterladen, zurück in OnlyAI gehen, „Ergebnisdatei laden“. Alternativ den vollständigen JSON-Codeblock in das aufklappbare Antwortfeld einfügen und speichern.
+6. Die Erkenntnisakte zeigt Entdeckung, Neuheit, menschlichen und wirtschaftlichen Wert, nächsten Handlungsschritt. Vollständige Quellen, Nachweise, institutionelle Möglichkeiten, Prüfprotokolle, Impact und Versionshistorie stehen unter Vertiefung.
 
-4. DATENSCHUTZ UND GRENZEN
-- GitHub Pages hostet nur Programmdateien öffentlich. Keine Nutzerverwaltung, keine Server-Datenbank, keine automatische Gerätesynchronisierung, keine automatische KI oder Hintergrundrecherche. Externe KI erfordert bewusstes Kopieren/Einfügen. Kein API-Schlüssel erforderlich.
-- Daten im Browser-localStorage, nicht verschlüsselt, abhängig von Browserprofil/URL. Bei sensiblen Daten besser keine persönlichen Angaben speichern. Sicherungen können alle Quellen und Akten enthalten: nur privat speichern. Browserdaten können verloren gehen; regelmäßig Sicherung exportieren. Über „Sicherung laden“ auf einem anderen Gerät übernehmen (ersetzt den bisherigen Bestand).
-- Verifikation der Wahrheit und Neuheit ist ein menschlich bzw. extern recherchierter Vorgang; die Anwendung prüft JSON-Struktur, Quellen-IDs und Pflichtfelder, nicht die tatsächliche Gültigkeit. Ein fehlender Treffer ist kein Beweis der Weltneuheit. Bei ungeprüften Angaben keine konkreten Ansprüche, Fristen, Diagnosen oder Förderungen voraussetzen.
-- Die vorhandene lokale Ollama-Installation wird nicht verändert und ist nicht direkt angeschlossen. GitHub Pages kann kein Python oder KI-Modell als Server ausführen. Für spätere direkte KI-Nutzung ist eine separate abgesicherte Schnittstelle erforderlich; kein geheimer Schlüssel in öffentliches JavaScript.
+GRENZEN / DATENSCHUTZ
+Keine automatische E-Mail-Sammlung, keine API, kein KI-Server. Die Anwendung erzeugt Untersuchungsaufträge und verwaltet Ergebnisse. Die eigentliche KI-Analyse und Recherche erfolgt außerhalb der statischen Seite. Die Dateiübernahme prüft die Struktur und Quellen-IDs, nicht die Wahrheit. PDF, DOCX, Buchdateien, Bilder, Audio und Videos werden nicht automatisch ausgewertet: geeigneten Text/Transkript/Beschreibung eingeben, Original bei Bedarf in der externen KI mitgeben. Persönliche Informationen und Erkenntnisdateien nicht in das öffentliche Repository laden. Sie verbleiben im Browser, bis sie ausdrücklich exportiert oder an eine externe KI weitergegeben werden. Regelmäßig eine Sicherung exportieren.
